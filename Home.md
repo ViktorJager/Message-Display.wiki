@@ -1,6 +1,6 @@
 # Wiki of Message Display 
 
-The Message Display is designed around a STM32F303xC microcontroller. It supports a wide range of unused I/O pins which easily can be configured. The microcontroller is configured with CubeMX.
+The Message Display is designed around the STM32F303xC microcontroller. It supports a wide range of unused I/O pins which easily can be configured. The microcontroller is configured with CubeMX.
 
 * MCU: [STM32F303RCT7 ](https://www.st.com/en/microcontrollers-microprocessors/stm32f303rc.html)
 * Display: [EA DOGM204-A](https://www.lcd-module.de/fileadmin/eng/pdf/doma/dogm204e.pdf)
