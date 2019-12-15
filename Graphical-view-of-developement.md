@@ -1,4 +1,4 @@
-# This section contains a graphical overview of the development process of the Message display.
+This section contains a graphical overview of the development process of the Message display.
 
 ### Block Diagram of early concept model
 ![Block Diagram of early concept model](https://github.com/ViktorJager/Message-Display/blob/master/resources/BlockDiagram.png)
